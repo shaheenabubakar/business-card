@@ -1,0 +1,37 @@
+<html>
+    <head>
+        <link rel="stylesheet" href="styles.css" />
+    </head>
+    <body>
+        <div class="card-wrapper">
+            <div class="card">
+                <div class="card-front">
+                    <div class="avatar">
+                        <img src="images/1696491756837.jpeg" alt="Shaheen Abu Bakar">
+                    </div>
+                    <div>
+                        <h3>Shaheen Abu Bakar</h3>
+                        <p>Fullstack + AI Engineer</p>
+                        <h4>Selangor, Malaysia</h4>
+                    </div>
+                </div>
+                <div class="card-back">
+                    <h3>About Me</h3>
+                    <p>I build AI-powered apps and fullstack solutions.</p>
+                </div>
+            </div>
+        </div>
+        <script>
+            const card = document.querySelector('.card');
+            card.classList.add('flip-init');
+
+            card.addEventListener('animationend', () => {
+                card.classList.remove('flip-init');
+            });
+            card.addEventListener('click', () => {
+                card.classList.toggle('flipped');
+            });
+        </script>
+    </body>
+</html>
+
